@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"D:\\\\karthi\\\\workspace\\\\mar2026\\\\indian_equity_research_assistant1\" && pip install \"mcp>=1.0.0\" \"langchain-mcp-adapters>=0.1.0\" yfinance==0.2.50 reportlab==4.2.0 python-multipart==0.0.9 bcrypt==4.1.2 langchain==0.3.0 langchain-anthropic==0.3.0 langchain-core==0.3.0 2>&1 | tail -20)",
+      "Bash(cd \"D:\\\\karthi\\\\workspace\\\\mar2026\\\\indian_equity_research_assistant1\" && pip install --only-binary=:all: numpy 2>&1 | tail -5)",
+      "Bash(cd \"D:\\\\karthi\\\\workspace\\\\mar2026\\\\indian_equity_research_assistant1\" && pip install \"mcp>=1.0.0\" \"langchain-mcp-adapters>=0.1.0\" \"yfinance>=0.2.50\" reportlab==4.2.0 python-multipart==0.0.9 bcrypt==4.1.2 2>&1 | tail -15)",
+      "Bash(pip show langchain langchain-anthropic langchain-core langchain-mcp-adapters mcp yfinance 2>&1 | grep -E \"^\\(Name|Version\\):\")",
+      "Bash(python -c \"from langchain_mcp_adapters.client import MultiServerMCPClient; print\\('MultiServerMCPClient OK'\\)\" 2>&1)",
+      "Bash(python -c \"from mcp.server.fastmcp import FastMCP; print\\('FastMCP OK'\\)\" 2>&1 && python -c \"from langgraph.checkpoint.memory import MemorySaver; print\\('MemorySaver OK'\\)\" 2>&1 && python -c \"from langgraph.types import interrupt, Command; print\\('interrupt/Command OK'\\)\" 2>&1)",
+      "Bash(python -c \"\nfrom langchain_mcp_adapters.client import MultiServerMCPClient\nimport inspect\nsig = inspect.signature\\(MultiServerMCPClient.__init__\\)\nprint\\('MultiServerMCPClient params:', list\\(sig.parameters.keys\\(\\)\\)\\)\n\" 2>&1 | grep -v \"Warning\\\\|warnings\")",
+      "Bash(python -c \"\nfrom langchain_mcp_adapters.client import MultiServerMCPClient\nimport inspect\nsrc = inspect.getsource\\(MultiServerMCPClient.__init__\\)\nprint\\(src[:2000]\\)\n\" 2>&1 | grep -v \"Warning\\\\|warnings\")",
+      "Bash(cd \"D:\\\\karthi\\\\workspace\\\\mar2026\\\\indian_equity_research_assistant1\" && python -c \"\nfrom src.agents.graph import app\nfrom src.agents.agent_state import AgentState\nfrom src.mcp.financial_server import mcp\nprint\\('All imports OK'\\)\nprint\\('Graph nodes:', list\\(app.nodes.keys\\(\\)\\) if hasattr\\(app, 'nodes'\\) else 'compiled'\\)\n\" 2>&1 | grep -v \"Warning\\\\|warnings\\\\|DeprecationWarning\")",
+      "Bash(cd \"D:\\\\karthi\\\\workspace\\\\mar2026\\\\indian_equity_research_assistant1\" && python -c \"\nfrom src.api.main import app as api_app\nfrom src.ui.dashboard import show\nfrom src.ui.chat import show\nfrom src.ui.reports import show, _generate_pdf\nprint\\('API and UI imports OK'\\)\n\" 2>&1 | grep -v \"Warning\\\\|warnings\")",
+      "Bash(python:*)",
+      "Bash(pip show:*)"
+    ]
+  }
+}
